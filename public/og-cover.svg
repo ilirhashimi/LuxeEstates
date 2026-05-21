@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#111111"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="url(#paint0_linear)"/>
+  <path d="M96 486C202 402 302 350 398 330C521 304 627 336 706 383C777 425 836 485 932 486H1104V534H96V486Z" fill="white" fill-opacity="0.09"/>
+  <text x="96" y="220" fill="#F5F0E8" font-family="Inter, Arial, sans-serif" font-size="28" letter-spacing="10">LUXE ESTATES</text>
+  <text x="96" y="315" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="78" font-weight="600">Luxury Real Estate</text>
+  <text x="96" y="390" fill="#E7D8BA" font-family="Inter, Arial, sans-serif" font-size="34">Curated residences, offices, and investment assets.</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="48" y1="48" x2="1152" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8F6A2A"/>
+      <stop offset="1" stop-color="#31515C"/>
+    </linearGradient>
+  </defs>
+</svg>

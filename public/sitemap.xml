@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://luxestate.example/</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/listing</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/contact</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/properties/skyline-penthouse-panoramic-terrace</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/properties/garden-residence-embassy-district</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/properties/business-loft-offices-city-core</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/properties/seafront-duplex-private-mooring</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/properties/retail-corner-unit-prime-avenue</loc>
+  </url>
+  <url>
+    <loc>https://luxestate.example/properties/private-courtyard-apartment-old-town</loc>
+  </url>
+</urlset>
